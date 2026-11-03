@@ -6,15 +6,15 @@ permalink: /en/club-championship-2026-2027/
 ---
 Group draw for this season's club championship.
 
-## Schedule 20/10
+## Schedule 3/11
 
 **Group A**
-- Xander Pauwels - Gert Cant
-- Gert Van Rij - Lieven Van Der Straeten
+- Tibo Maes - Kurt Vanhauwaert
+- Gert Van Rij - Gert Cant
 
 **Group B**
-- Oreste Lalli - Harry Cattoir
-- Joeri Ruyssinck - Koen Vandevelde
+- Koen Vandevelde - Oreste Lalli
+- Harry Cattoir - Senne Meuleman
 
 ## Results 22/9
 
@@ -46,9 +46,29 @@ Group draw for this season's club championship.
 - Harry Cattoir - Oreste Lalli: 1 - 0
 - Senne Meuleman - Joeri Ruyssinck: 1 - 0
 
+## Results 20/10
+
+**Group A**
+- Gert Van Rij - Lieven Van Der Straeten: ½ - ½
+- Xander Pauwels - Gert Cant: 1 - 0
+
+**Group B**
+- Joeri Ruyssinck - Koen Vandevelde: ½ - ½
+- Oreste Lalli - Harry Cattoir: 1 - 0
+
+## Results 27/10
+
+**Group A**
+- Tibo Maes - Yordi De Block: 0 - 1
+- Lieven Van Der Straeten - Kurt Vanhauwaert: ½ - ½
+
+**Group B**
+- Henri Lemahieu - Harry Cattoir: 1 - 0
+- Senne Meuleman - Frank D'hooge: 1 - 0
+
 ## Current standings
 
-<p><em>Updated after round 3 (6/10). The Meuleman-Lemahieu game from 29/9 was postponed.</em></p>
+<p><em>Updated after round 5 (27/10). The Meuleman-Lemahieu game from 29/9 was postponed.</em></p>
 
 <h3>Group A</h3>
 
@@ -56,14 +76,14 @@ Group draw for this season's club championship.
 <table class="results">
   <thead><tr><th>#</th><th>Name</th><th>Played</th><th>Score</th></tr></thead>
   <tbody>
-    <tr><td>1</td><td>Xander Pauwels</td><td>2</td><td>1½</td></tr>
-    <tr><td>2</td><td>Lieven Van Der Straeten</td><td>2</td><td>1</td></tr>
-    <tr><td>3</td><td>Gert Van Rij</td><td>1</td><td>1</td></tr>
-    <tr><td>4</td><td>Kurt Vanhauwaert</td><td>2</td><td>1</td></tr>
-    <tr><td>5</td><td>Yordi De Block</td><td>2</td><td>1</td></tr>
-    <tr><td>6</td><td>Tibo Maes</td><td>2</td><td>½</td></tr>
+    <tr><td>1</td><td>Xander Pauwels</td><td>3</td><td>2½</td></tr>
+    <tr><td>2</td><td>Yordi De Block</td><td>3</td><td>2</td></tr>
+    <tr><td>3</td><td>Lieven Van Der Straeten</td><td>4</td><td>2</td></tr>
+    <tr><td>4</td><td>Gert Van Rij</td><td>2</td><td>1½</td></tr>
+    <tr><td>5</td><td>Kurt Vanhauwaert</td><td>3</td><td>1½</td></tr>
+    <tr><td>6</td><td>Tibo Maes</td><td>3</td><td>½</td></tr>
     <tr><td>7</td><td>Eric Van De Wynkele</td><td>0</td><td>0</td></tr>
-    <tr><td>8</td><td>Gert Cant</td><td>1</td><td>0</td></tr>
+    <tr><td>8</td><td>Gert Cant</td><td>2</td><td>0</td></tr>
   </tbody>
 </table>
 </div>
@@ -74,13 +94,13 @@ Group draw for this season's club championship.
 <table class="results">
   <thead><tr><th>#</th><th>Name</th><th>Played</th><th>Score</th></tr></thead>
   <tbody>
-    <tr><td>1</td><td>Frank D'hooge</td><td>2</td><td>1</td></tr>
-    <tr><td>2</td><td>Senne Meuleman</td><td>1</td><td>1</td></tr>
-    <tr><td>3</td><td>Oreste Lalli</td><td>2</td><td>1</td></tr>
-    <tr><td>4</td><td>Harry Cattoir</td><td>1</td><td>1</td></tr>
-    <tr><td>5</td><td>Koen Vandevelde</td><td>1</td><td>½</td></tr>
-    <tr><td>6</td><td>Joeri Ruyssinck</td><td>2</td><td>½</td></tr>
-    <tr><td>7</td><td>Henri Lemahieu</td><td>1</td><td>0</td></tr>
+    <tr><td>1</td><td>Senne Meuleman</td><td>2</td><td>2</td></tr>
+    <tr><td>2</td><td>Oreste Lalli</td><td>3</td><td>2</td></tr>
+    <tr><td>3</td><td>Frank D'hooge</td><td>3</td><td>1</td></tr>
+    <tr><td>4</td><td>Harry Cattoir</td><td>3</td><td>1</td></tr>
+    <tr><td>5</td><td>Koen Vandevelde</td><td>2</td><td>1</td></tr>
+    <tr><td>6</td><td>Joeri Ruyssinck</td><td>3</td><td>1</td></tr>
+    <tr><td>7</td><td>Henri Lemahieu</td><td>2</td><td>1</td></tr>
   </tbody>
 </table>
 </div>

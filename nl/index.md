@@ -16,10 +16,10 @@ Kom gerust eens langs op een [clubavond]({{ "/nl/schedule/" | relative_url }}), 
 
 ## Binnenkort
 
-- **Clubkampioenschap:** eerstvolgende partijen op dinsdag 20/10 —
+- **Clubkampioenschap:** eerstvolgende partijen op dinsdag 3/11 —
   [bekijk de resultaten]({{ "/nl/clubkampioenschap-2026-2027/" | relative_url }}).
-  - Reeks A: Xander Pauwels - Gert Cant, Gert Van Rij - Lieven Van Der Straeten
-  - Reeks B: Oreste Lalli - Harry Cattoir, Joeri Ruyssinck - Koen Vandevelde
+  - Reeks A: Tibo Maes - Kurt Vanhauwaert, Gert Van Rij - Gert Cant
+  - Reeks B: Koen Vandevelde - Oreste Lalli, Harry Cattoir - Senne Meuleman
 - **Interclub:** eerstvolgende wedstrijd op zondag 15/11, uit —
   [bekijk de kalender]({{ "/nl/interclub/" | relative_url }}).
 
