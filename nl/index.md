@@ -14,7 +14,9 @@ eens in het echt en zonder al te veel druk wil proberen.
 Kom gerust eens langs op een [clubavond]({{ "/nl/schedule/" | relative_url }}), of lees meer
 [over onze club]({{ "/nl/about/" | relative_url }}).
 
-## Nieuws uit de interclub
+## Nieuws
+
+**Pion-eindspelen oefenen? Nu kan het!** Gert Cant, al jaren lid van onze club, ontwikkelde een eigen applicatie om pion-eindspelen te oefenen. Of je nu net begint of al jaren speelt: pion-eindspelen vormen een belangrijk deel van het schaakspel, en wie ze goed beheerst, haalt vaak half punten en volle punten binnen die anders verloren gaan. Ga aan de slag, oefen op je eigen tempo en word een stukje beter — [probeer de app hier uit](https://chess-app-a21ee.web.app/). Bedankt, Gert, voor dit mooie initiatief!
 
 **De ommekeer is ingezet voor onze ploeg in 5de afdeling!** Na een moeizame seizoensstart volgden eerst een gelijkspel (2-2 in Leuze) en daarna de eerste overwinning (3-1 tegen Zottegem 4).
 

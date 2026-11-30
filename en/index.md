@@ -14,7 +14,9 @@ in person without too much competitive pressure.
 Come by for a [club evening]({{ "/en/schedule/" | relative_url }}), or read more
 [about our club]({{ "/en/about/" | relative_url }}).
 
-## Interclub news
+## News
+
+**Practise pawn endgames — now you can!** Gert Cant, a longtime member of our club, has built his own app for practising pawn endgames. Whether you are just starting out or have played for years, pawn endgames are an important part of the game, and mastering them often turns half points into full points. Get started, practise at your own pace and improve a little every day — [try the app here](https://chess-app-a21ee.web.app/). Thank you, Gert, for this great initiative!
 
 **The turnaround has begun for our team in 5th division!** After a rough start to the season, they first drew (2-2 at Leuze) and then won for the first time (3-1 against Zottegem 4).
 
