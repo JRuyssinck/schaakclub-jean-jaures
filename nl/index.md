@@ -14,13 +14,16 @@ eens in het echt en zonder al te veel druk wil proberen.
 Kom gerust eens langs op een [clubavond]({{ "/nl/schedule/" | relative_url }}), of lees meer
 [over onze club]({{ "/nl/about/" | relative_url }}).
 
+## Nieuws uit de interclub
+
+**De ommekeer is ingezet voor onze ploeg in 5de afdeling!** Na een moeizame seizoensstart volgden eerst een gelijkspel (2-2 in Leuze) en daarna de eerste overwinning (3-1 tegen Zottegem 4).
+
 ## Binnenkort
 
-- **Clubkampioenschap:** eerstvolgende partijen op dinsdag 3/11 —
+- **Clubkampioenschap:** eerstvolgende partijen op dinsdag 8/12 (indeling nog niet bekend) —
   [bekijk de resultaten]({{ "/nl/clubkampioenschap-2026-2027/" | relative_url }}).
-  - Reeks A: Tibo Maes - Kurt Vanhauwaert, Gert Van Rij - Gert Cant
-  - Reeks B: Koen Vandevelde - Oreste Lalli, Harry Cattoir - Senne Meuleman
-- **Interclub:** eerstvolgende wedstrijd op zondag 15/11, uit —
+- **Interclub:** eerstvolgende wedstrijd op zondag 20/12, uit —
   [bekijk de kalender]({{ "/nl/interclub/" | relative_url }}).
 
 {% include puzzle-of-the-day.html %}
+{% include game-viewer.html %}

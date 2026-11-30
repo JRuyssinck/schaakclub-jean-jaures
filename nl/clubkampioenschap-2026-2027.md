@@ -6,15 +6,34 @@ permalink: /nl/clubkampioenschap-2026-2027/
 ---
 Reeksindeling voor het clubkampioenschap van dit seizoen.
 
-## Planning 3/11
+## Uitslagen 3/11
 
 **Reeks A**
-- Tibo Maes - Kurt Vanhauwaert
-- Gert Van Rij - Gert Cant
+- Tibo Maes - Kurt Vanhauwaert: 1 - 0
+- Gert Van Rij - Gert Cant: 1 - 0
 
 **Reeks B**
-- Koen Vandevelde - Oreste Lalli
-- Harry Cattoir - Senne Meuleman
+- Harry Cattoir - Senne Meuleman: 1 - 0
+- Koen Vandevelde - Oreste Lalli: 1 - 0
+
+## Uitslagen 10/11
+
+**Reeks A**
+- Tibo Maes - Gert Van Rij: 0 - 1
+
+**Reeks B**
+- Joeri Ruyssinck - Henri Lemahieu: 0 - 1
+- Harry Cattoir - Koen Vandevelde: 0 - 1
+
+## Uitslagen 24/11
+
+**Reeks A**
+- Yordi De Block - Gert Cant: ½ - ½
+- Xander Pauwels - Gert Van Rij: 1 - 0
+
+**Reeks B**
+- Frank D'hooge - Henri Lemahieu: 0 - 1
+- Koen Vandevelde - Joeri Ruyssinck: 1 - 0
 
 ## Uitslagen 22/9
 
@@ -68,7 +87,7 @@ Reeksindeling voor het clubkampioenschap van dit seizoen.
 
 ## Huidige stand
 
-<p><em>Bijgewerkt na ronde 5 (27/10). De partij Meuleman-Lemahieu van 29/9 werd uitgesteld.</em></p>
+<p><em>Bijgewerkt na ronde 8 (24/11). De partij Meuleman-Lemahieu van 29/9 werd uitgesteld.</em></p>
 
 <h3>Reeks A</h3>
 
@@ -76,14 +95,14 @@ Reeksindeling voor het clubkampioenschap van dit seizoen.
 <table class="results">
   <thead><tr><th>#</th><th>Naam</th><th>Gespeeld</th><th>Score</th></tr></thead>
   <tbody>
-    <tr><td>1</td><td>Xander Pauwels</td><td>3</td><td>2½</td></tr>
-    <tr><td>2</td><td>Yordi De Block</td><td>3</td><td>2</td></tr>
-    <tr><td>3</td><td>Lieven Van Der Straeten</td><td>4</td><td>2</td></tr>
-    <tr><td>4</td><td>Gert Van Rij</td><td>2</td><td>1½</td></tr>
-    <tr><td>5</td><td>Kurt Vanhauwaert</td><td>3</td><td>1½</td></tr>
-    <tr><td>6</td><td>Tibo Maes</td><td>3</td><td>½</td></tr>
-    <tr><td>7</td><td>Eric Van De Wynkele</td><td>0</td><td>0</td></tr>
-    <tr><td>8</td><td>Gert Cant</td><td>2</td><td>0</td></tr>
+    <tr><td>1</td><td>Xander Pauwels</td><td>4</td><td>3½</td></tr>
+    <tr><td>2</td><td>Gert Van Rij</td><td>5</td><td>3½</td></tr>
+    <tr><td>3</td><td>Yordi De Block</td><td>4</td><td>2½</td></tr>
+    <tr><td>4</td><td>Lieven Van Der Straeten</td><td>4</td><td>2</td></tr>
+    <tr><td>5</td><td>Kurt Vanhauwaert</td><td>4</td><td>1½</td></tr>
+    <tr><td>6</td><td>Tibo Maes</td><td>5</td><td>1½</td></tr>
+    <tr><td>7</td><td>Gert Cant</td><td>4</td><td>½</td></tr>
+    <tr><td>8</td><td>Eric Van De Wynkele</td><td>0</td><td>0</td></tr>
   </tbody>
 </table>
 </div>
@@ -94,13 +113,13 @@ Reeksindeling voor het clubkampioenschap van dit seizoen.
 <table class="results">
   <thead><tr><th>#</th><th>Naam</th><th>Gespeeld</th><th>Score</th></tr></thead>
   <tbody>
-    <tr><td>1</td><td>Senne Meuleman</td><td>2</td><td>2</td></tr>
-    <tr><td>2</td><td>Oreste Lalli</td><td>3</td><td>2</td></tr>
-    <tr><td>3</td><td>Frank D'hooge</td><td>3</td><td>1</td></tr>
-    <tr><td>4</td><td>Harry Cattoir</td><td>3</td><td>1</td></tr>
-    <tr><td>5</td><td>Koen Vandevelde</td><td>2</td><td>1</td></tr>
-    <tr><td>6</td><td>Joeri Ruyssinck</td><td>3</td><td>1</td></tr>
-    <tr><td>7</td><td>Henri Lemahieu</td><td>2</td><td>1</td></tr>
+    <tr><td>1</td><td>Koen Vandevelde</td><td>5</td><td>4</td></tr>
+    <tr><td>2</td><td>Henri Lemahieu</td><td>4</td><td>3</td></tr>
+    <tr><td>3</td><td>Senne Meuleman</td><td>3</td><td>2</td></tr>
+    <tr><td>4</td><td>Oreste Lalli</td><td>4</td><td>2</td></tr>
+    <tr><td>5</td><td>Harry Cattoir</td><td>5</td><td>2</td></tr>
+    <tr><td>6</td><td>Frank D'hooge</td><td>4</td><td>1</td></tr>
+    <tr><td>7</td><td>Joeri Ruyssinck</td><td>5</td><td>1</td></tr>
   </tbody>
 </table>
 </div>

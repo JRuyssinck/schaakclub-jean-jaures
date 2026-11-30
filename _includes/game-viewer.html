@@ -1,0 +1,27 @@
+{% comment %}
+  Replayable game board. Needs chessboard.js + chess.js, which puzzle-of-the-day.html
+  already loads -- include this AFTER that include.
+{% endcomment %}
+<div class="game-viewer"
+     data-piece-base="{{ '/assets/img/chesspieces/wikipedia/' | relative_url }}">
+  <h2>{% if page.lang == 'en' %}Game of the round{% else %}Partij van de ronde{% endif %}</h2>
+  <p class="game-meta">
+    {% if page.lang == 'en' %}
+      Interclub 5B, round 4 (29/11): <strong>Zottegem 4</strong> (White) – <strong>Jean Jaures Gent 2</strong> (Black), <strong>0–1</strong>
+    {% else %}
+      Interclub 5B, ronde 4 (29/11): <strong>Zottegem 4</strong> (wit) – <strong>Jean Jaures Gent 2</strong> (zwart), <strong>0–1</strong>
+    {% endif %}
+  </p>
+  <div id="game-board" class="game-board"></div>
+  <p class="game-status" id="game-status" aria-live="polite"></p>
+  <p class="game-controls">
+    <button type="button" class="button" id="game-start" aria-label="{% if page.lang == 'en' %}Start{% else %}Begin{% endif %}">⏮</button>
+    <button type="button" class="button" id="game-prev" aria-label="{% if page.lang == 'en' %}Previous move{% else %}Vorige zet{% endif %}">◀</button>
+    <button type="button" class="button" id="game-next" aria-label="{% if page.lang == 'en' %}Next move{% else %}Volgende zet{% endif %}">▶</button>
+    <button type="button" class="button" id="game-end" aria-label="{% if page.lang == 'en' %}End{% else %}Einde{% endif %}">⏭</button>
+  </p>
+  <script type="text/plain" id="game-pgn">
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Bc4 Nf6 5. e5 d5 6. Bb5 Ne4 7. Bxc6+ bxc6 8. Nxd4 Bc5 9. Be3 Bb7 10. Qg4 O-O 11. f3 Bxd4 12. Bxd4 c5 13. fxe4 cxd4 14. exd5 Qxd5 15. O-O Qxe5 16. Nd2 Qe3+ 17. Rf2 Rad8 18. Nc4 Qe6 19. Qxe6 fxe6 20. Rxf8+ Rxf8 21. Ne5 Rf5 22. Re1 Bd5 23. a3 h5 24. Ng6 Kf7 25. Ne5+ Ke7 26. Ng6+ Kd6 27. Rf1 Rxf1+ 28. Kxf1 Be4 29. Nf4 g6 30. c3 dxc3 31. bxc3 e5 32. Ne2 Bd3 33. Kf2 Bxe2 34. Kxe2 Kd5 35. Kd3 e4+ 36. Ke3 c5 37. h4 a5 38. g3 Kc4 39. Kxe4 Kxc3 40. Kd5 c4 41. Kc5 Kb3 42. Kd4 c3 43. Kd3 Kb2 0-1
+  </script>
+</div>
+<script src="{{ '/assets/js/game-viewer.js' | relative_url }}"></script>
